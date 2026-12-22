@@ -1,5 +1,12 @@
 # Praktikum PBO 2 Pertemuan 13: Exception Handling dan Unit Test
 
+## Tangkapan Layar Hasil Test
+Hasil akhir setelah semua eksperimen dikembalikan: 33 test lulus.
+
+![Tangkapan layar panel Test Results yang menunjukkan 33 test lulus](Srenshoot/test-results-33-lulus.png)
+
+![Tangkapan layar panel Output yang menunjukkan Tests run 33, Failures 0, dan BUILD SUCCESS](Srenshoot/output-maven-build-success.png)
+
 ## Eksperimen Praktikum 6
 1\. DENDA_PER_HARI diubah dari 1000 jadi 2000. Ada 3 test yang gagal. Pertama, hitungDendaSesuaiHariTerlambat untuk data "1, 1000" (harusnya 1000 tapi keluar 2000). Kedua, data "5, 5000" (harusnya 5000 tapi keluar 10000). Ketiga, kembaliTerlambatDikenaiDenda (harusnya 3000 tapi keluar 6000). Jadi test ini menjaga besar denda per hari. Kalau tarif diubah tanpa mengubah test, langsung ketahuan.
 
