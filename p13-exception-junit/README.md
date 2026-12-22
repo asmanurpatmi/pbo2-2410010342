@@ -1,7 +1,6 @@
 # Praktikum PBO 2 Pertemuan 13: Exception Handling dan Unit Test
 
 ## Tangkapan Layar Hasil Test
-Hasil akhir setelah semua eksperimen dikembalikan: 33 test lulus.
 
 ![Tangkapan layar panel Test Results yang menunjukkan 33 test lulus](screenshot/test-results-33-lulus.png)
 
